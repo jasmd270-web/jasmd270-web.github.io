@@ -3,66 +3,47 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ibrahim Bro | Technology, AI & Tutorials</title>
-  <meta name="description" content="Ibrahim Bro — প্রযুক্তি, কৃত্রিম বুদ্ধিমত্তা, টিউটোরিয়াল ও দরকারি অনলাইন টুলস সম্পর্কে জানুন।">
-  <meta name="theme-color" content="#0b57d0">
+  <meta name="description" content="Ibrahim Bro — প্রযুক্তি, কৃত্রিম বুদ্ধিমত্তা, টিউটোরিয়াল ও অনলাইন টুলস।">
+  <meta name="theme-color" content="#101827">
+  <title>Ibrahim Bro — Technology, AI & Tutorials</title>
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="index.html"><span class="brand-mark">IB</span><span>Ibrahim <b>Bro</b></span></a>
-    <nav class="nav" id="nav">
-      <a href="index.html">হোম</a><a href="about.html">আমার সম্পর্কে</a><a href="contact.html">যোগাযোগ</a>
-    </nav>
-    <div class="header-actions">
-      <button class="icon-btn" id="themeBtn" aria-label="থিম পরিবর্তন">☾</button>
-      <button class="menu-btn" id="menuBtn" aria-label="মেনু">☰</button>
+<header class="site-header">
+  <a class="brand" href="index.html"><span class="brand-mark">IB</span><span>Ibrahim <b>Bro</b><small>Technology • AI • Knowledge</small></span></a>
+  <nav aria-label="প্রধান মেনু">
+    <a href="index.html">হোম</a><a href="about.html">আমার সম্পর্কে</a><a href="contact.html">যোগাযোগ</a>
+  </nav>
+  <div class="header-actions">
+    <button id="langToggle" class="icon-btn" type="button" aria-label="Change language">EN</button>
+    <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle theme">☾</button>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow" data-bn="স্বাগতম Ibrahim Bro-তে" data-en="WELCOME TO IBRAHIM BRO">স্বাগতম Ibrahim Bro-তে</span>
+      <h1 data-bn="প্রযুক্তি শিখুন, <em>সামনে এগিয়ে যান।</em>" data-en="Learn technology. <em>Move forward.</em>">প্রযুক্তি শিখুন, <em>সামনে এগিয়ে যান।</em></h1>
+      <p data-bn="AI, প্রযুক্তি, অনলাইন টুলস ও সহজ টিউটোরিয়াল—সবকিছু এক জায়গায়।" data-en="AI, technology, online tools and easy tutorials — all in one place.">AI, প্রযুক্তি, অনলাইন টুলস ও সহজ টিউটোরিয়াল—সবকিছু এক জায়গায়।</p>
+      <a class="primary-btn" href="#latest" data-bn="লেখাগুলো দেখুন ↘" data-en="Explore articles ↘">লেখাগুলো দেখুন ↘</a>
     </div>
-  </header>
-
-  <main class="container">
-    <section class="hero">
-      <div class="eyebrow">TECHNOLOGY • AI • KNOWLEDGE</div>
-      <h1>প্রযুক্তির জগৎ শিখুন<br><span>সহজভাবে, নিজের ভাষায়।</span></h1>
-      <p>কৃত্রিম বুদ্ধিমত্তা, প্রযুক্তি, অনলাইন টুলস এবং প্রয়োজনীয় টিউটোরিয়াল—সব এক জায়গায়।</p>
-      <div class="hero-actions">
-        <a class="primary-btn" href="#latest">লেখা পড়ুন <span>→</span></a>
-        <a class="secondary-btn" href="about.html">আমার সম্পর্কে</a>
-      </div>
-    </section>
-
-    <section class="search-wrap" aria-label="সাইটে খুঁজুন">
-      <span>⌕</span><input id="siteSearch" type="search" placeholder="ওয়েবসাইটে খুঁজুন..." aria-label="ওয়েবসাইটে খুঁজুন">
-      <kbd>Search</kbd>
-    </section>
-
-    <section class="section">
-      <div class="section-heading"><div><div class="eyebrow">EXPLORE</div><h2>যে বিষয়গুলো পাবেন</h2></div></div>
-      <div class="category-grid">
-        <a class="category-card" href="#latest"><span class="category-icon">🤖</span><h3>কৃত্রিম বুদ্ধিমত্তা</h3><p>AI-এর ব্যবহার ও নতুন প্রযুক্তি</p></a>
-        <a class="category-card" href="#latest"><span class="category-icon">💻</span><h3>প্রযুক্তি</h3><p>ডিজিটাল দুনিয়ার খবর ও ধারণা</p></a>
-        <a class="category-card" href="#latest"><span class="category-icon">📘</span><h3>টিউটোরিয়াল</h3><p>ধাপে ধাপে শেখার গাইড</p></a>
-        <a class="category-card" href="#latest"><span class="category-icon">🧰</span><h3>অনলাইন টুলস</h3><p>কাজের দরকারি ওয়েব টুল</p></a>
-      </div>
-    </section>
-
-    <section class="section" id="latest">
-      <div class="section-heading"><div><div class="eyebrow">THE BLOG</div><h2>সর্বশেষ লেখা</h2></div><span class="muted">নতুন লেখা শিগগিরই যোগ হবে</span></div>
-      <div class="empty-card"><div class="empty-icon">✍️</div><h3>আপনার প্রথম পোস্টের অপেক্ষায়</h3><p>এখানে প্রযুক্তি, AI ও টিউটোরিয়াল বিষয়ক লেখা প্রকাশিত হবে।</p></div>
-    </section>
-
-    <section class="subscribe-strip">
-      <div><div class="eyebrow">STAY CONNECTED</div><h2>নতুন কিছু শিখতে থাকুন</h2><p>ভিডিও ও আপডেট পেতে আমাদের সোশ্যাল প্ল্যাটফর্মে যুক্ত থাকুন।</p></div>
-      <a class="primary-btn" href="https://www.youtube.com/@SwapnerPotheStories" target="_blank" rel="noopener">YouTube চ্যানেল ↗</a>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="footer-inner"><a class="brand" href="index.html"><span class="brand-mark">IB</span><span>Ibrahim <b>Bro</b></span></a><p>Technology • AI • Knowledge</p>
-      <div class="footer-links"><a href="about.html">আমার সম্পর্কে</a><a href="contact.html">যোগাযোগ</a><a href="privacy-policy.html">গোপনীয়তা নীতি</a><a href="disclaimer.html">দায়স্বীকার</a></div>
-      <small>© <span id="year"></span> Ibrahim Bro. সর্বস্বত্ব সংরক্ষিত।</small>
+    <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="glow-card"><span>AI</span><strong>Ideas<br>into<br>action.</strong><small>IB / 2026</small></div><i class="spark s1">✦</i><i class="spark s2">✧</i></div>
+  </section>
+  <section class="search-section">
+    <label class="searchbox"><span>⌕</span><input id="siteSearch" type="search" placeholder="লেখা বা বিষয় খুঁজুন..." aria-label="Search articles"><kbd>SEARCH</kbd></label>
+    <div class="chips"><button class="chip active" data-filter="all">সব</button><button class="chip" data-filter="AI">AI</button><button class="chip" data-filter="Technology">প্রযুক্তি</button><button class="chip" data-filter="Tutorial">টিউটোরিয়াল</button></div>
+  </section>
+  <section id="latest" class="content-section">
+    <div class="section-heading"><div><span class="eyebrow">THE JOURNAL</span><h2 data-bn="সর্বশেষ লেখা" data-en="Latest articles">সর্বশেষ লেখা</h2></div><span class="muted">01 — 03</span></div>
+    <div id="articleGrid" class="article-grid">
+      <article class="article-card" data-category="AI"><div class="article-visual visual-ai">✳<span>ARTIFICIAL INTELLIGENCE</span></div><div class="article-body"><span class="tag">AI</span><h3>কৃত্রিম বুদ্ধিমত্তা: নতুনদের জন্য পরিচিতি</h3><p>AI কী, কীভাবে কাজে লাগে এবং শেখা শুরু করবেন কোথা থেকে।</p><a href="_posts/ai-for-beginners.md">আরও পড়ুন ↗</a></div></article>
+      <article class="article-card" data-category="Technology"><div class="article-visual visual-tech">⌘<span>TECHNOLOGY</span></div><div class="article-body"><span class="tag">প্রযুক্তি</span><h3>দৈনন্দিন কাজে প্রযুক্তির ব্যবহার</h3><p>সময় বাঁচাতে ও কাজ গুছিয়ে নিতে কিছু কার্যকর ডিজিটাল ধারণা।</p><a href="_posts/useful-tech.md">আরও পড়ুন ↗</a></div></article>
+      <article class="article-card" data-category="Tutorial"><div class="article-visual visual-tutorial">↗<span>STEP BY STEP</span></div><div class="article-body"><span class="tag">টিউটোরিয়াল</span><h3>নিজের প্রথম ওয়েবসাইট প্রকাশ</h3><p>GitHub Pages দিয়ে বিনা খরচে একটি সাধারণ ওয়েবসাইট প্রকাশের ধারণা।</p><a href="_posts/first-website.md">আরও পড়ুন ↗</a></div></article>
     </div>
-  </footer>
-  <script src="assets/js/main.js"></script>
-</body>
-</html>
+    <p id="noResults" class="muted hidden">কোনো লেখা পাওয়া যায়নি। অন্য শব্দ দিয়ে খুঁজুন।</p>
+  </section>
+  <section class="about-strip"><span class="eyebrow">ABOUT THIS SPACE</span><h2>জানার আগ্রহ থেকেই<br><em>নতুন কিছু শুরু।</em></h2><p>আমি ইব্রাহিম। প্রযুক্তি ও কৃত্রিম বুদ্ধিমত্তা নিয়ে কাজ করতে ভালোবাসি। এখানে শেখা ও জানা বিষয়গুলো সহজভাবে শেয়ার করি।</p><a href="about.html" class="text-link">আরও জানুন ↗</a></section>
+</main>
+<footer><a class="brand footer-brand" href="index.html"><span class="brand-mark">IB</span><span>Ibrahim <b>Bro</b><small>Technology • AI • Knowledge</small></span></a><div class="footer-links"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy-policy.html">Privacy</a><a href="disclaimer.html">Disclaimer</a></div><small>© 2026 Ibrahim Bro. All rights reserved.</small></footer>
+<script src="assets/js/main.js"></script>
+</body></html>
